@@ -1,0 +1,5 @@
+{
+  "name": "LAST WHISPER",
+  "description": "3D multiplayer survival horror game featuring 2-6 survivors against an independent AI hunter across five atmospheric environments.",
+  "requestFramePermissions": ["microphone"]
+}
